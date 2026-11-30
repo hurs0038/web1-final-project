@@ -130,23 +130,52 @@
                 <h2>Contact Us</h2>
 
                 <!-- contact form  -->
+                 <!-- divs will be formatted properly with css -->
                 <div>
-                    <!-- name input  -->
-                    <label for="fullname">Full Name</label>
-                    <input type="text" id="fullname" name="fullname">
+                    <h3>Send us a message</h3>
+                    <form action="#" method="post">
+                        <div>
+                            <!-- name input  -->
+                            <label for="fullname">Full Name</label>
+                            <input type="text" id="fullname" name="fullname">
+                        </div>
+                        <br>
+                        <div>
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+                        <br>
+                        <div>
+                            <label for="message">Message</label>
+                            <input type="text" id="message" name="message">
+                        </div>
+                        <br>
+                        <button type="submit">Send</button>
+                    </form>
                 </div>
-                <br>
-                <div>
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email">
-                </div>
-                <br>
-                <div>
-                    <label for="message">Message</label>
-                    <input type="text" id="message" name="message">
-                </div>
-                <br>
-                <button type="submit">Send</button>
+
+                <!-- hours of operation table, to be formatted with css  -->
+                 <div>
+                    <h3>Hours of operation</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Days</th>
+                                <th>Hours</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Monday - Friday</td>
+                                <td>9 AM - 6 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Saturday - Sunday</td>
+                                <td>Closed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                 </div>
              </section>
     </main>
 </body>
