@@ -197,3 +197,17 @@ p {
     width: 100%;
     object-fit: cover;
 }
+/* inner card padding  */
+.card-content {
+    padding: 1.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/* push button to bottom  */
+.card-content p {
+    font-size: 0.95rem;
+    flex: 1;
+}
+
