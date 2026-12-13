@@ -123,6 +123,20 @@ btn.hover {
     border: 1px solid #c78c06;
 }
 
+.btn-submit {
+    background-color: #222;
+    color: #c78c06;
+    border: none;
+    padding: 0.5rem 1rem;
+    font-size: 1.15rem;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background-color: #c78c06;
+    color: #222;
+}
+
 /* full-width dark header  */
 .site-header {
     background-color: #222;
