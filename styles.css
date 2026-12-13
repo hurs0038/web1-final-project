@@ -88,3 +88,58 @@ h4 {
 p {
     margin-bottom: 1rem;
 }
+
+/* full-width dark header  */
+.site-header {
+    background-color: #222;
+    padding: 1rem 0;
+}
+
+/* stack header items vertically  */
+.header-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* logo width  */
+.logo-box img {
+    width: 90px;
+}
+
+/* stack nav items vertically  */
+.main-nav ul {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+/* make nav links full width  */
+.main-nav a {
+    display: block;
+    padding: 0.9rem 1rem;
+    color:#c78c06;
+    font-size: 1.1rem;
+}
+
+/* lay out search input and button side by side  */
+.search-form {
+    display: flex;
+    width: 100%;
+}
+
+/* allow search input to expand to fill remaining width  */
+.search-form input {
+    flex: 1;
+    padding: 0.65rem 0.75rem;
+    background-color: white;
+    color: #222;
+}
+
+/* full background banner  */
+.home-one {
+    background-image: url('images/main-banner.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 4rem 0;
+}
