@@ -425,6 +425,7 @@ team-info p {
         grid-template-areas:
             "form location"
             "hours hours";
+        align-items: start;
         gap: 1.5rem;
     }
 
