@@ -432,12 +432,12 @@ team-info p {
         grid-area: form;
     }
 
-    .location-wrap {
-        grid-area: location;
-    }
-
     .hours-wrap {
         grid-area: hours;
+    }
+
+    .location-wrap {
+        grid-area: location;
     }
 
     .location-wrap iframe {
