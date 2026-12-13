@@ -505,4 +505,9 @@ team-info p {
     .location-wrap iframe {
         height: 360px;
     }
+
+    .btn-dark {
+        width: 100%;
+        align-self: stretch;
+    }
 }
