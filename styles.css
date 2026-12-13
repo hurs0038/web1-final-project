@@ -50,8 +50,41 @@ table {
 
 /* mobile first layout styles  */
 
+/* cap content width at 1200px , center , add side gutters */
 .container {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 1rem;
+}
+
+/* main page headline scale  */
+h1 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+/* section heading  */
+h2 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+/* card and subsection heading  */
+h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+}
+/* role / subheading  */
+h4 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+/* default spacing below paragraph  */
+p {
+    margin-bottom: 1rem;
 }
