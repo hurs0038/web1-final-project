@@ -170,3 +170,30 @@ p {
 .about-text p:last-child {
     margin-bottom: 0;
 }
+
+/* services section  */
+
+/* vertical padding  */
+.services-section {
+    padding: 2.5rem 0;
+}
+
+/* single column card stack  */
+.services-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+/* service card  */
+.service-card {
+    background-color: #ffe6ac;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ensure card spans full width  */
+.service-card img {
+    width: 100%;
+    object-fit: cover;
+}
