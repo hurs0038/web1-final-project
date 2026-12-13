@@ -143,3 +143,9 @@ p {
     background-position: center;
     padding: 4rem 0;
 }
+
+.home-overlay {
+    background-color: rgba(34, 34, 34, 0.75);
+    color: white;
+    padding: 2.5rem 1.25rem;
+}
