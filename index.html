@@ -43,67 +43,90 @@
         </section>
 
         <!-- about us section, will justify text and image later with css  -->
-         <section id="about">
-            <img src="images/about-us.jpg" alt="office lounge banner">
-            <h2>About Us</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
-         </section>
+         <section id="about" class="about-section">
+            <div class="container about-grid">
+                <div class="about-image">
+                    <img src="images/about-us.jpg" alt="office lounge banner">
+                </div>
+                <div class="about-text">
+                    <h2>About Us</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
+                </div>
+            </div>
+            </section>
 
          <!-- services section  -->
-          <section id="services">
-            <h2>Our Services</h2>
-            <!-- each block will be an article, formatted later with css to be blocks in proper rows  -->
-             <!-- digital section  -->
-            <article>
-                <img src="images/digital.jpg" alt="person using laptop and smartphone">
-                <h3>Digital Transformation</h3>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
-                <!-- button, not formatted yet  -->
-                <a href="#">Digital Plans</a>
-            </article>
+          <section id="services" class="services-section">
+            <div class="container">
+                <h2>Our Services</h2>
+                <!-- each block will be an article, formatted later with css to be blocks in proper rows  -->
+                
+                <div class="services-grid">
+                    <!-- digital section  -->
+                    <article class="service-card card-digital">
+                        <img src="images/digital.jpg" alt="person using laptop and smartphone">
+                        <div class="card-content">
+                            <h3>Digital Transformation</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
+                            <!-- button, not formatted yet  -->
+                            <a href="#">Digital Plans</a>
+                        </div>
+                    </article>
 
-            <!-- marketing section  -->
-             <article>
-                <img src="images/marketing.jpg" alt="laptop displaying graph">
-                <h3>Marketing</h3>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
-                <a href="#">Marketing Plans</a>
-             </article>
+                    <!-- marketing section  -->
+                    <article class="service-card card-marketing">
+                        <img src="images/marketing.jpg" alt="laptop displaying graph">
+                        <div class="card-content">
+                            <h3>Marketing</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
+                            <a href="#">Marketing Plans</a>
+                        </div>
+                    </article>
 
-             <!-- video section  -->
-              <article>
-                <img src="images/video.jpg" alt="smartphone showing youtube">
-                <h3>Video Production</h3>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
-                <a href="#">Video Plans</a>
-              </article>
-              
-              <!-- web dev section  -->
-              <article>
-                <img src="images/web.jpg" alt="smartphone and pen">
-                <h3>Web Development</h3>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
-                <a href="#">Web Plans</a>
-              </article>
+                    <!-- video section  -->
+                    <article class="service-card card-video">
+                        <img src="images/video.jpg" alt="smartphone showing youtube">
+                        <div class="card-content">
+                            <h3>Video Production</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
+                            <a href="#">Video Plans</a>
+                        </div>
+                    </article>
+                    
+                    <!-- web dev section  -->
+                    <article class="service-card card-web">
+                        <img src="images/web.jpg" alt="smartphone and pen">
+                        <div class="card-content">
+                            <h3>Web Development</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
+                            <a href="#">Web Plans</a>
+                        </div>
+                    </article>
 
-              <!-- print section  -->
-               <article>
-                <img src="images/print.jpg" alt="newspaper dispensers">
-                <h3>Print</h3>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
-                <a href="#">Print Plans</a>
-               </article>
+                    <!-- print section  -->
+                    <article class="service-card card-print">
+                        <img src="images/print.jpg" alt="newspaper dispensers">
+                        <div class="card-content">
+                            <h3>Print</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
+                            <a href="#">Print Plans</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
           </section>
 
           <!-- our vision section, needs to be formatted  -->
-           <section id="vision">
+           <section id="vision" class="vision-section">
             <!-- image will be sized properly and formatted with css  -->
             <img src="images/vision.jpg" alt="Blue and white origami boats">
-            <h2> Our Vision</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
-            <!-- learn more button  -->
-            <a href="#">Learn More</a>
+            <div class="container">
+                <h2> Our Vision</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
+                <!-- learn more button  -->
+                <a href="#">Learn More</a>
+            </div>
            </section>
 
            <!-- our team section  -->
