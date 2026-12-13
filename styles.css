@@ -341,7 +341,7 @@ team-info p {
         font-size: 2.75rem;
     }
 
-    .header-inner {
+    .home-one {
         flex-direction: row;
         align-items: center;
         justify-content: space-between;
