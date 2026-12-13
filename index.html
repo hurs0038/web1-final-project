@@ -7,15 +7,15 @@
 </head>
 <body>
     <!-- header & nav -->
-    <header>
-        <div>
+    <header class="site-header">
+        <div class="logo-box">
             <!-- logo image, not sized or formatted yet  -->
             <img src="images/logo.png" alt="Logo">
         </div>
-        <nav>
+        <nav class="main-nav">
             <!-- will format the nav and rest of header properly with css -->
             <ul>
-                <li><a href="#home">Home</a></li>
+                <li><a href="#home" class="active">Home</a></li>
                 <li><a href="#about">About Us</a></li>
                 <li><a href="#services">Services</a></li>
                 <li><a href="#team">Team</a></li>
@@ -23,7 +23,7 @@
             </ul>
         </nav>
         <!-- search bar with magnifying glass icon, needs to be formatted properly later -->
-        <form action="#" method="get">
+        <form class="search-form" action="#" method="get">
             <input type="search" placeholder="Search" aria-label="Search">
             <button type="submit">&#128269;</button>
         </form>
@@ -31,13 +31,15 @@
 <!-- main content  -->
     <main>
         <!-- first home section, need to wrap text and image properly with css  -->
-        <section id="home">
-            <!-- unformatted image, need to css  -->
-            <img src="images/main-banner.jpg" alt="modern office banner">
-            <h1>Welcome to Three Star Media</h1>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
-            <!-- connect with us button, rough for now but will look better with css style  -->
-            <a href="#contact">Connect with us</a>
+        <section id="home" class="home-one">
+            <div class="container"></div>
+                <!-- unformatted image, need to css  -->
+                <img src="images/main-banner.jpg" alt="modern office banner">
+                <h1>Welcome to Three Star Media</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
+                <!-- connect with us button, rough for now but will look better with css style  -->
+                <a href="#contact">Connect with us</a>
+            </div>
         </section>
 
         <!-- about us section, will justify text and image later with css  -->
