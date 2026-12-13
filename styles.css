@@ -437,7 +437,7 @@ team-info p {
     }
 
     .hours-wrap {
-        grid-area: location;
+        grid-area: hours;
     }
 
     .location-wrap iframe {
