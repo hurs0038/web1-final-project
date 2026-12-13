@@ -282,7 +282,7 @@ team-info p {
 }
 
 .form-group input,
-.form-group texturea {
+.form-group textarea {
     width: 100%;
     padding: 0.5rem;
     border: 1px solid #222;
