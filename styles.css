@@ -214,4 +214,13 @@ p {
 /* full bleed vision background image  */
 .vision-section {
     background-image: url(images/vision.jpg);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 2.5rem 0;
+}
+
+.vision-section p {
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
 }
