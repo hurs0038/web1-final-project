@@ -245,6 +245,7 @@ btn.hover {
     background-color: #ffe6ac;
     display: flex;
     flex-direction: column;
+    min-width: 0;
 }
 
 /* ensure card spans full width  */
