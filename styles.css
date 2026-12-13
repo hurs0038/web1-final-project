@@ -211,3 +211,7 @@ p {
     flex: 1;
 }
 
+/* full bleed vision background image  */
+.vision-section {
+    background-image: url(images/vision.jpg);
+}
