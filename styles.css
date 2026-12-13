@@ -342,15 +342,20 @@ team-info p {
     }
 
     .site-header {
+        display: flex;
         flex-direction: row;
+        flex-wrap: nowrap;
         align-items: center;
         justify-content: space-between;
+        gap: 1rem;
     }
 
     .logo-box {
         background-color: transparent;
         padding: 0;
         width: auto;
+        flex: 0 0 auto;
+        max-width: fit-content;
     }
 
     .main-nav ul {
